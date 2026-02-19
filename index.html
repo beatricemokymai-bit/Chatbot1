@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modernus Chatbot</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="chat-wrapper">
+        <div class="chat-header">
+            <div class="user-info">
+                <div class="avatar">
+                    <img src="avatar.png" alt="AI Asistentas" onerror="this.src='https://robohash.org/ai-assistant?set=set1&bgset=bg1'">
+                    <span class="status-dot"></span>
+                </div>
+                <div>
+                    <h4>AI Asistentas</h4>
+                    <p>Prisijungęs</p>
+                </div>
+            </div>
+            <div class="header-actions">
+                <button class="icon-btn" id="darkModeBtn" title="Tamsus režimas">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="icon-btn" id="clearChat" title="Išvalyti pokalbį">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+        </div>
+
+        <div class="chat-body">
+        </div>
+
+        <div class="chat-footer">
+            <input type="text" id="messageInput" placeholder="Rašykite žinutę..." autocomplete="off">
+            <button class="send-btn" id="sendBtn">
+                <i class="fas fa-paper-plane"></i>
+            </button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
